@@ -13,7 +13,9 @@ jobs:
       - uses: Platane/snk@v3
         with:
           github_user_name: Bouric0076
-          outputs: dist/github-contribution-grid-snake.svg
+          outputs: |
+            dist/github-contribution-grid-snake.svg?color_snake=#1B1916&color_dots=#EFEAE2,#E2D3C4,#D0B49A,#C4896A,#A85A45
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#F3EFE6&color_dots=#161410,#2C261F,#4A3B30,#7A5E48,#B08968
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
